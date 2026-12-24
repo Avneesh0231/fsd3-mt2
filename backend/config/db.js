@@ -4,6 +4,7 @@ export const connectDB = async () => {
   try {
     await mongoose.connect(process.env.MONGO_URI, {
       dbName: 'CampusEventDB',
+      authSource: 'admin',
     });
     console.log(`MongoDB connected: CampusEventDB`);
   } catch (error) {

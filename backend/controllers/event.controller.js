@@ -1,5 +1,6 @@
 import mongoose from 'mongoose';
 import Event from '../models/Event.js';
+import Registration from '../models/Registration.js';
 
 export const createEvent = async (req, res) => {
   try {
@@ -32,6 +33,8 @@ export const deleteEvent = async (req, res) => {
     if (!event) {
       return res.status(404).json({ message: 'Event not found' });
     }
+
+    await Registration.deleteMany({ eventId: event._id });
 
     return res.status(200).json({ message: 'Event deleted successfully', event });
   } catch (error) {
