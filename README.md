@@ -1,3 +1,9 @@
+Backend url:
+https://campus-event-backend-wqaa.onrender.com
+
+Frontend url:
+https://campus-event-frontend-ht7n.onrender.com
+
 # Campus Event Registration System
 
 A full-stack campus event management application for creating campus events, registering students, viewing participation, and managing event records.
